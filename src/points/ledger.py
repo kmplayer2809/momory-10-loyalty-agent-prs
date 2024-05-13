@@ -29,3 +29,4 @@ class Ledger:
 
 # == ghi chú thay đổi ==
 # - Tính điểm trong ngày theo giờ Việt Nam
+# - Ghi chú cách tính điểm theo 10.000đ
