@@ -19,3 +19,4 @@ def redeem(ledger, wallet_id: str, reward_id: str) -> dict:
 
 # == ghi chú thay đổi ==
 # - Chuẩn hoá thông báo không đủ điểm
+# - Thêm test đổi quà khi thiếu điểm
