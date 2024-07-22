@@ -31,3 +31,4 @@ class Ledger:
 # - Tính điểm trong ngày theo giờ Việt Nam
 # - Ghi chú cách tính điểm theo 10.000đ
 # - Chặn cộng điểm trùng cho cùng giao dịch
+# - Thêm log khi ví chạm trần điểm
