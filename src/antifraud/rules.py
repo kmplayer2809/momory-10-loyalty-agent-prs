@@ -26,3 +26,4 @@ def flag(transfers: list[dict], wallet_id: str, now) -> list[str]:
 # - Tách hàm đếm số lần chuyển
 # - Thêm test luật velocity
 # - Ghi chú ngưỡng velocity
+# - Ghi chú ngưỡng velocity
