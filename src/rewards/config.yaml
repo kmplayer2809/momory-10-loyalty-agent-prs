@@ -2,3 +2,7 @@
 rewards:
   redeem_hold_hours: 0
   max_redeems_per_day: 5
+
+
+# == ghi chú thay đổi ==
+# - Log mỗi lần đổi quà
