@@ -8,3 +8,4 @@ points:
 # == ghi chú thay đổi ==
 # - Sửa typo trong docstring sổ điểm
 # - Chặn cộng điểm trùng cho cùng giao dịch
+# - Thêm log khi ví chạm trần điểm
