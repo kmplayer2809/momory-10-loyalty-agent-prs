@@ -26,3 +26,4 @@ def earn(ledger, wallet_id: str, txn_id: str, amount_vnd: int) -> int:
 # - Tính điểm trong ngày theo giờ Việt Nam
 # - Ghi chú cách tính điểm theo 10.000đ
 # - Chặn cộng điểm trùng cho cùng giao dịch
+# - Thêm test làm tròn điểm
