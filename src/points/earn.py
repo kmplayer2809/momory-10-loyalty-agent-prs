@@ -27,3 +27,4 @@ def earn(ledger, wallet_id: str, txn_id: str, amount_vnd: int) -> int:
 # - Ghi chú cách tính điểm theo 10.000đ
 # - Chặn cộng điểm trùng cho cùng giao dịch
 # - Thêm test làm tròn điểm
+# - Sửa typo trong docstring sổ điểm
