@@ -16,3 +16,4 @@ def get_reward(reward_id: str) -> dict:
 # - Log mỗi lần đổi quà
 # - Thêm quà vé xem phim
 # - Thêm test đổi quà khi thiếu điểm
+# - Chuẩn hoá thông báo không đủ điểm
