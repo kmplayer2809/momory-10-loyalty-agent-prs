@@ -17,3 +17,4 @@ def get_reward(reward_id: str) -> dict:
 # - Thêm quà vé xem phim
 # - Thêm test đổi quà khi thiếu điểm
 # - Chuẩn hoá thông báo không đủ điểm
+# - Cập nhật giá điểm voucher
