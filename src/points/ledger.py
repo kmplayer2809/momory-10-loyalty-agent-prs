@@ -32,3 +32,4 @@ class Ledger:
 # - Ghi chú cách tính điểm theo 10.000đ
 # - Chặn cộng điểm trùng cho cùng giao dịch
 # - Thêm log khi ví chạm trần điểm
+# - Thêm test làm tròn điểm
