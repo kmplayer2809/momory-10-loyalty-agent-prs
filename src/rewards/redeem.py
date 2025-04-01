@@ -22,3 +22,4 @@ def redeem(ledger, wallet_id: str, reward_id: str, request_id: str) -> dict:
 # - Thêm test đổi quà khi thiếu điểm
 # - Chuẩn hoá thông báo không đủ điểm
 # - Thêm quà vé xem phim
+# - Thêm quà vé xem phim
