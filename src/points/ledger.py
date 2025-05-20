@@ -33,3 +33,4 @@ class Ledger:
 # - Chặn cộng điểm trùng cho cùng giao dịch
 # - Thêm log khi ví chạm trần điểm
 # - Thêm test làm tròn điểm
+# - Tính điểm trong ngày theo giờ Việt Nam
