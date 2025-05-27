@@ -10,3 +10,4 @@ points:
 # - Chặn cộng điểm trùng cho cùng giao dịch
 # - Thêm log khi ví chạm trần điểm
 # - Ghi chú cách tính điểm theo 10.000đ
+# - Thêm test làm tròn điểm
